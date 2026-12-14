@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard | Faculty Directory</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('fsd-theme') || ''; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">FD</span><span>Faculty Directory<small class="brand-sub">Academic Network</small></span></a>
+    <nav><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><button type="button" id="logout" class="btn ghost">Logout</button><button type="button" id="theme" class="icon-btn" aria-label="Toggle dark mode">&#9680;</button></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="page-head"><h1>Admin dashboard</h1><p class="muted">Manage the directory data.</p></div>
+    <div class="stats" id="stats"></div>
+    <div class="tabs" id="tabs" role="tablist">
+      <button type="button" data-tab="faculty">Faculty</button>
+      <button type="button" data-tab="universities">Universities</button>
+      <button type="button" data-tab="departments">Departments</button>
+      <button type="button" data-tab="courses">Courses</button>
+    </div>
+    <div class="toolbar"><input type="search" id="filter" aria-label="Search faculty" placeholder="Search by name or course"><button type="button" class="btn" id="add">Add</button></div>
+    <div class="table-wrap"><table id="table"></table></div>
+    <div id="pager" class="pager"></div>
+    <dialog id="editor"><form id="form" novalidate></form></dialog>
+    <dialog id="confirm"><p></p><div class="actions"><button type="button" class="btn ghost" value="no">Cancel</button><button type="button" class="btn danger" value="yes">Delete</button></div></dialog>
+  </main>
+  <footer><div class="wrap">Faculty Directory &middot; Software Engineering (CSC3201) &middot; Egyptian Chinese University</div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

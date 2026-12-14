@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universities | Faculty Directory</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('fsd-theme') || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">FD</span><span>Faculty Directory<small class="brand-sub">Academic Network</small></span></a>
+    <nav><a href="index.html">Home</a><a href="results.html">Faculty</a><a href="universities.html">Universities</a><a href="login.html">Admin</a><button type="button" id="theme" class="icon-btn" aria-label="Toggle dark mode">&#9680;</button></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="page-head"><h1>Universities</h1><p class="muted">Choose a university to see its departments and people.</p></div>
+    <div id="unis" class="cards"></div>
+    <section id="departments"></section>
+  </main>
+  <footer><div class="wrap">Faculty Directory &middot; Software Engineering (CSC3201) &middot; Egyptian Chinese University</div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/universities.js"></script>
+</body>
+</html>

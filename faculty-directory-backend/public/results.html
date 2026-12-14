@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search results | Faculty Directory</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('fsd-theme') || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">FD</span><span>Faculty Directory<small class="brand-sub">Academic Network</small></span></a>
+    <nav><a href="index.html">Home</a><a href="results.html">Faculty</a><a href="universities.html">Universities</a><a href="login.html">Admin</a><button type="button" id="theme" class="icon-btn" aria-label="Toggle dark mode">&#9680;</button></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="page-head"><h1>Faculty</h1><p class="muted">Search and filter across all universities.</p></div>
+    <form id="search" class="panel">
+      <div class="searchbar">
+        <input type="search" name="q" aria-label="Name or course" placeholder="Name or course">
+        <button class="btn">Search</button>
+      </div>
+      <div class="filters"><label>University<select name="university_id"><option value="">All universities</option></select></label>
+      <label>Department<select name="department_id"><option value="">All departments</option></select></label>
+      <label>Expertise<input name="expertise" placeholder="e.g. Databases"></label></div>
+    </form>
+    <p id="count" class="muted" aria-live="polite"></p>
+    <div id="results" class="cards"></div>
+    <div id="pager" class="pager"></div>
+  </main>
+  <footer><div class="wrap">Faculty Directory &middot; Software Engineering (CSC3201) &middot; Egyptian Chinese University</div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
